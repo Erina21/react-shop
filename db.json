@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "John Doe",
+      "email": "john@example.com"
+    },
+    {
+      "name": "Erina Grabanica",
+      "email": "erinagrabanica16@gmail.com",
+      "password": "klsfkjzdfnv",
+      "id": "bnXL0Hlw1To"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

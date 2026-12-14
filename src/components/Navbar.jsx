@@ -6,7 +6,8 @@ function Navbar() {
         {label: 'Home', to: '/'},
         {label: 'Products', to: '/products'},
         {label: 'Cart', to: '/cart'},
-        {label: 'Login', to: '/login'},
+        { label: 'Login', to: '/login' },
+        { label: 'Register', to: '/register' }
     ]
     return (
       
